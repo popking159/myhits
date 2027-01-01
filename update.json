@@ -1,5 +1,7 @@
 {
-    "version": "2.0.0",
-    "changelog": "- اصدار جديد 2.0.0.\n- اصلاح مشكلة تسجيل الخطوط واختفاء النصوص (تسجيل جميع الخطوط المدمجة تلقائياً مع دعم إعادة التسجيل).\n- اصدار موحد (all) بملفات بايثون مباشرة بدون الحاجة لتجميع .so أو toolchains.",
-    "script_url": "https://raw.githubusercontent.com/popking159/myhits/main/myinstaller.sh"
+    "version": "2.1.0",
+    "changelog": "- الترقية إلى الإصدار 2.1.0\n- دعم كامل لبايثون 3.15 (تم التحقق عبر Python 3.12 - 3.15)\n- رفع ملفات الإضافة المصدرية إلى GitHub وحذف ملفات .ipk القديمة من المستودع\n- تفعيل GitHub Actions Workflow و GitHub Releases مع روابط التحميل من أحدث إصدار (Latest Release)\n- تحديث المثبت التلقائي myinstaller.sh للتحميل مباشرة من أحدث إصدار على GitHub Releases\n- تسجيل جميع الخطوط المدمجة (Almarai / NeoSans / JfFlat) بشكل صحيح لمنع اختفاء النصوص مع حزمة بايثون شاملة (Architecture: all)",
+    "script_url": "https://raw.githubusercontent.com/popking159/myhits/main/myinstaller.sh",
+    "release_url": "https://github.com/popking159/myhits/releases/latest",
+    "download_url": "https://github.com/popking159/myhits/releases/latest/download/enigma2-plugin-extensions-myhits_all.ipk"
 }
